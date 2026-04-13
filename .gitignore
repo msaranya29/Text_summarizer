@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.lock
+CACHEDIR.TAG
+saved_summary_model/
+summary_model.zip
+__pycache__/
+*.pyc
